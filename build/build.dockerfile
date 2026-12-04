@@ -12,7 +12,7 @@ RUN apk add --no-cache tzdata \
 
 # Required to generate the REST API documentation.
 RUN apk add --no-cache npm nghttp2-dev \
-    && npm install apidoc@"^0.17.0" -g
+    && npm install apidoc@"^1.2.0" -g
 
 # Download the DINOv2 weights used by LabelBOT.
 RUN curl -L -o /var/www/public/assets/dinov2_vits14.onnx https://github.com/biigle/core/releases/download/v3.106.0/dinov2_vits14.onnx
