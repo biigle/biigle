@@ -108,6 +108,14 @@ return [
             'root' => storage_path('pending-metadata'),
         ],
 
+
+        'annotation-guideline' => [
+            'driver' => 'local',
+            'root' => storage_path('app/public/annotation-guideline'),
+            'url' => env('APP_URL').'/storage/annotation-guideline',
+            'visibility' => 'public',
+        ],
+
     ],
 
 ];
